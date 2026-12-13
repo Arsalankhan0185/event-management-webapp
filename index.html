@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Horizon | Event Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark">EH</span><div><h1>Event Horizon</h1><p>Make every moment an event.</p></div></div>
+    <span class="header-tag">EVENTS · EXPERIENCES · MEMORIES</span>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <div><p class="eyebrow">YOUR NEXT GREAT EXPERIENCE</p><h2>Discover what's <span>happening.</span></h2>
+      <p class="intro-copy">Browse upcoming events, find something you love, or add an event of your own.</p></div>
+      <div class="event-count"><strong id="eventCount">0</strong><span>events listed</span></div>
+    </section>
+
+    <section class="toolbar">
+      <div><h3>Explore Events</h3><p>Find your next date on the calendar.</p></div>
+      <input id="searchInput" type="search" placeholder="Search by event name or date…" aria-label="Search events">
+    </section>
+    <section id="eventList" class="event-grid" aria-live="polite"></section>
+    <p id="emptyState" class="empty-state" hidden>No events found. Try another search or add a new event.</p>
+
+    <section class="form-section">
+      <div class="form-heading"><div><p class="eyebrow">ADD TO THE CALENDAR</p><h3>Create an Event</h3></div><span class="plus">+</span></div>
+      <form id="eventForm">
+        <div class="form-grid">
+          <label>Event Name<input id="eventName" type="text" placeholder="e.g. Creative Design Meetup" required></label>
+          <label>Event Date<input id="eventDate" type="date" required></label>
+          <label class="full">Event Description<textarea id="eventDescription" rows="3" placeholder="Tell people what this event is about…" required></textarea></label>
+        </div>
+        <p id="formMessage" class="form-message" role="alert"></p>
+        <button class="primary-btn" type="submit">Add Event <span>→</span></button>
+      </form>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Event Horizon</span><span>Built with HTML · CSS · JavaScript</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>

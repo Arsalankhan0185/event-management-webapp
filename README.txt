@@ -1,0 +1,1 @@
+Event Horizon Web App\nOpen index.html locally. Deploy the three files to a public GitHub repository and enable GitHub Pages from main /root.\n
